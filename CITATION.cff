@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite the Zenodo deposit."
+title: "From Rasayana to Nutraceutical: Empirical Regulatory Translation of Ayurvedic Substrates"
+authors:
+  - family-names: Aggarwal
+    given-names: Vibhav
+    orcid: "https://orcid.org/0009-0000-7686-7119"
+  - family-names: Dixit
+    given-names: Ashok
+date-released: "2026-04-21"
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.19682053"
+    description: "Zenodo deposit (version of record)"
+repository-code: "https://github.com/Vibhav-Aggarwal/rasayana-regulatory-translation"
